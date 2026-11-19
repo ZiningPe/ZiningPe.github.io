@@ -4,14 +4,14 @@
    ============================================================ */
 
 :root {
-  --paper:   #f5f2ea;   /* warm off-white */
-  --paper-2: #ece7db;   /* deeper band */
-  --ink:     #1b1a16;   /* near-black, warm */
-  --ink-soft:#413e37;   /* body text */
-  --muted:   #857f72;   /* meta / captions */
-  --line:    #d8d1c1;   /* hairline rules */
-  --accent:  #9a4527;   /* sienna / brick */
-  --accent-d:#7c3620;
+  --paper:   #ffffff;   /* white */
+  --paper-2: #f3f5f8;   /* cool grey band */
+  --ink:     #14181f;   /* near-black, neutral */
+  --ink-soft:#363c47;   /* body text */
+  --muted:   #6b7380;   /* meta / captions */
+  --line:    #dde1e8;   /* hairline rules */
+  --accent:  #1f3864;   /* navy */
+  --accent-d:#16294a;
   --gold:    #8a6d1e;   /* muted secondary */
 
   --font-head: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -40,7 +40,7 @@ a { color: inherit; }
    ============================================================ */
 #navbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  background: rgba(245,242,234,.82);
+  background: rgba(255,255,255,.86);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color .3s ease, background .3s ease;

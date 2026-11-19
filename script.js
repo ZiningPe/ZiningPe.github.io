@@ -64,10 +64,10 @@ heroPhoto?.addEventListener('error', () => {
   const avatar = document.createElement('div');
   avatar.style.cssText = `
     width:210px;height:262px;border-radius:2px;
-    background:#ece7db;border:1px solid #d8d1c1;
-    box-shadow:12px 12px 0 #ece7db,12px 12px 0 1px #d8d1c1;
+    background:#f3f5f8;border:1px solid #dde1e8;
+    box-shadow:12px 12px 0 #f3f5f8,12px 12px 0 1px #dde1e8;
     display:flex;align-items:center;justify-content:center;
-    font-family:'Fraunces',serif;font-size:4rem;color:#9a4527;
+    font-family:'Fraunces',serif;font-size:4rem;color:#1f3864;
   `;
   avatar.textContent = 'ZW';
   heroPhoto.parentElement.appendChild(avatar);

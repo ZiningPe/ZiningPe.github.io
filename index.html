@@ -41,25 +41,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&amp;display=swap&amp;text=%E7%8E%8B%E7%B4%AB%E5%87%9D" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261130t" />
+  <link rel="stylesheet" href="style.css?v=20261130w" />
 </head>
-<body>
+<body class="home">
 
   <!-- ========== NAV ========== -->
   <nav id="navbar">
     <div class="nav-inner">
+      <a class="nav-brand" href="./">Zining Wang <span lang="zh">王紫凝</span></a>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#selected-research">Research</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
+        <li><a href="./" class="active-nav" aria-current="page">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="./#contact">Contact</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </nav>
 
@@ -72,9 +67,7 @@
     </div>
   </header>
 
-
   <div class="layout">
-  <!-- ========== PROFILE ========== -->
   <section id="hero">
     <div class="hero-inner">
       <div class="hero-text">
@@ -98,7 +91,7 @@
   </section>
 
   <main>
-  <!-- ========== ABOUT ========== -->
+  <div class="home-split">
   <section id="about" class="section">
     <div class="container">
       <h2 class="section-title reveal">About</h2>
@@ -176,147 +169,9 @@
     </div>
   </section>
 
-  <!-- ========== SELECTED RESEARCH ========== -->
-  <section id="selected-research" class="section">
+  <aside id="news" class="section home-news" aria-label="Latest news">
     <div class="container">
-      <h2 class="section-title">Selected Research</h2>
-      <h3 class="rgroup-title">Published &amp; Accepted</h3>
-      <div class="rgrid">
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Non-linear Spatiotemporal Impacts of High-Speed Railway on Land Price">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/hsr-land.jpg" alt="Land price against distance to the high-speed rail station, counties with a station" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/hsr-land-3.jpg" alt="Land price against distance to the nearest station, counties without a station" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/hsr-land-2.jpg" alt="Land price against months since approval and since operation" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title">Non-linear Spatiotemporal Impacts of High-Speed Railway on Land Price</h4>
-          <p class="rcard-src">Transportation Research Part A · Accepted 2026</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> Across <strong>1.47 million</strong> land transactions, prices fall sharply with distance to the station up to about <strong>40 km</strong> and then flatten. Counties without a station see a second price peak near <strong>90 km</strong>.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Temporal Evolution of Spatial Spillovers of Green Innovation">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/aaag.jpg" alt="Development stages and city clusters used to trace spillovers of green innovation" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/aaag-2.jpg" alt="Moran's I and Geary's C by year" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/aaag-4.jpg" alt="Table 5: OLS and spatial econometric estimates with the spatial-temporal weight matrix" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/aaag-3.jpg" alt="Direct and indirect effects over time" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title"><a href="https://doi.org/10.1080/24694452.2026.2683548" target="_blank" rel="noopener">Temporal Evolution of Spatial Spillovers of Green Innovation</a></h4>
-          <p class="rcard-src">Annals of the American Association of Geographers · 2026</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> A dynamic spatial-temporal weight matrix for <strong>276 cities</strong> (2008–2021) shows strong positive spillovers, and a <strong>2017</strong> break from intercity competition to regional synergy.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: How China's Low-Carbon City Pilot Program Promotes Green Investment">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/lccp.jpg" alt="Maps of green investment and low-carbon pilot cities in China" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/lccp-2.jpg" alt="Event-study coefficients around pilot implementation" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/lccp-4.jpg" alt="Table 2: enterprise-level difference-in-differences results" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/lccp-3.jpg" alt="Moran's index of green investment by year" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title"><a href="https://doi.org/10.1057/s41599-026-07607-z" target="_blank" rel="noopener">How China's Low-Carbon City Pilot Program Promotes Green Investment</a></h4>
-          <p class="rcard-src">Humanities and Social Sciences Communications · 2026</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> The pilot program raises green investment by <strong>8.1–15.7%</strong> at the firm level and <strong>36–56%</strong> at the city level, with positive spillovers to neighbouring cities.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Identifying Functional Agglomerations and Urban Centers with Open Data and Machine Learning">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/centers-3.jpg" alt="Five-step framework from POI grids to urban sub-centers" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/centers-2.jpg" alt="Functional agglomerations identified in central Guangzhou" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/centers.jpg" alt="Guangzhou Master Plan 2018–2035 beside the urban centers estimated from open data" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title"><a href="https://doi.org/10.1016/j.jum.2025.04.004" target="_blank" rel="noopener">Identifying Functional Agglomerations and Urban Centers with Open Data and Machine Learning</a></h4>
-          <p class="rcard-src">Journal of Urban Management · 2025</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> K-means clustering of open POI data finds <strong>63 agglomerations</strong> and <strong>11 centers</strong> in Guangzhou, consistent with the city's 2018–2035 master plan.</p>
-        </article>
-      </div>
-      <h3 class="rgroup-title">Working Papers</h3>
-      <div class="rgrid">
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Rain, River and the Downstream Cancer Mortality: Pesticide Usage in China">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/wp-pesticide-3.jpg" alt="River-flow spatio-temporal weight matrix framework" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-pesticide-4.jpg" alt="Table 1: own and upstream pesticide use and cancer deaths" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-pesticide-2.jpg" alt="Effects by cancer site and by pesticide class" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-pesticide.jpg" alt="Predicted downstream cancer deaths avoided by a 10% pesticide cut, and their concentration across source counties" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title">Rain, River and the Downstream Cancer Mortality: Pesticide Usage in China</h4>
-          <p class="rcard-src">Under review</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> A <strong>10%</strong> cut in pesticide use would avert about <strong>7,800</strong> cancer deaths a year in the registries. One tenth of counties generate <strong>two thirds</strong> of the downstream deaths.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Health Returns to Water Infrastructure: Evidence from a Policy Discontinuity in China">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/wp-water.jpg" alt="Treatment plants and cancer registry areas around the Qinling–Huai River line, and capacity north and south of it" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-water-2.jpg" alt="Discontinuities in treatment capacity and pollutant loads at the line" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-water-3.jpg" alt="Discontinuities in cancer mortality at the line, by sex" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-water-4.jpg" alt="Table 1: effect of wastewater treatment capacity on female cancer mortality" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title">Health Returns to Water Infrastructure: Evidence from a Policy Discontinuity in China</h4>
-          <p class="rcard-src">Submitted</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> Each additional <strong>1 million m³/day</strong> of wastewater treatment capacity lowers cumulative cancer mortality to age 74 by <strong>12.9%</strong> for women and <strong>7.5%</strong> for men.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Global Street-Level Indicators Link Street Types to Planning History in 688 Cities">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/wp-prospect-2.jpg" alt="Within-city inequality of eight streetscape measures by country" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-prospect.jpg" alt="World map of 688 cities coloured by five streetscape archetypes" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-prospect-3.jpg" alt="Regression coefficients of planning history, religion and geography on streetscape measures" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title">Global Street-Level Indicators Link Street Types to Planning History in 688 Cities</h4>
-          <p class="rcard-src">Submitted</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> <strong>Ten million</strong> street views from <strong>688 cities</strong> reduce to <strong>five</strong> recurring street types. Planning history, not climate, predicts what a city's streets look like.</p>
-        </article>
-        <article class="rcard">
-          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: The 15-Minute Green Necklace: How Granular Parks Enhance Land Value">
-            <div class="rtrack" tabindex="0">
-              <div class="rslide"><img src="assets/research/wp-green-2.jpg" alt="Data, XGBoost and graph network framework" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-green-1.jpg" alt="Land price against distance to parks, and the 15-minute walking rings" loading="lazy" /></div>
-              <div class="rslide"><img src="assets/research/wp-green-3.jpg" alt="Neighbour effect of parks by city and city tier" loading="lazy" /></div>
-            </div>
-            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
-            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
-            <div class="rdots"></div>
-          </div>
-          <h4 class="rcard-title">The 15-Minute Green Necklace: How Granular Parks Enhance Land Value</h4>
-          <p class="rcard-src">Under review</p>
-          <p class="rcard-res"><span class="rcard-label">Result.</span> Across <strong>1.2 million</strong> land transactions (2012–2022), prices stay high within about <strong>1.5 km</strong> of a park and decline beyond it. Small, granular green spaces carry higher premiums than large central parks.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== NEWS ========== -->
-  <section id="news" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">Latest News</h2>
+      <h2 class="section-title reveal">News</h2>
       <div class="news-list">
 
         <div class="news-item reveal">
@@ -405,404 +260,115 @@
 
       </div>
     </div>
-  </section>
+  </aside>
+  </div>
 
-  <!-- ========== EDUCATION ========== -->
-  <section id="education" class="section section-alt">
+  <section id="selected-research" class="section">
     <div class="container">
-      <h2 class="section-title reveal">Education</h2>
-      <div class="timeline">
-
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-card">
-            <div class="tl-header">
-              <div>
-                <h3>Hong Kong University of Science and Technology</h3>
-                <p class="tl-sub">PhD Program · Division of Public Policy</p>
-              </div>
-              <span class="tl-date">Oct 2025 – Present</span>
+      <h2 class="section-title">Selected Research</h2>
+      <h3 class="rgroup-title">Published &amp; Accepted</h3>
+      <div class="rgrid">
+        <article class="rcard">
+          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Non-linear Spatiotemporal Impacts of High-Speed Railway on Land Price">
+            <div class="rtrack" tabindex="0">
+              <div class="rslide"><img src="assets/research/hsr-land.jpg" alt="Land price against distance to the high-speed rail station, counties with a station" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/hsr-land-3.jpg" alt="Land price against distance to the nearest station, counties without a station" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/hsr-land-2.jpg" alt="Land price against months since approval and since operation" loading="lazy" /></div>
             </div>
-            <p class="tl-body">
-              Investigating the intersection of Deep Learning, LLMs, and 3D Visualization to tackle
-              complex urban planning challenges and facilitate Evidence-based Planning.
-            </p>
-            <div class="tl-tags">
-              <span>Urban AI</span><span>Deep Learning</span><span>LLMs</span><span>3D Visualization</span>
-            </div>
+            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
+            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
+            <div class="rdots"></div>
           </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-card">
-            <div class="tl-header">
-              <div>
-                <h3>Kyushu University</h3>
-                <p class="tl-sub">Master's Degree · International Program in Public Economics</p>
-              </div>
-              <span class="tl-date">Oct 2023 – Aug 2025</span>
+          <h4 class="rcard-title">Non-linear Spatiotemporal Impacts of High-Speed Railway on Land Price</h4>
+          <p class="rcard-src">Transportation Research Part A · Accepted 2026</p>
+          <p class="rcard-res"><span class="rcard-label">Result.</span> Across <strong>1.47 million</strong> land transactions, prices fall sharply with distance to the station up to about <strong>40 km</strong> and then flatten. Counties without a station see a second price peak near <strong>90 km</strong>.</p>
+        </article>
+        <article class="rcard">
+          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Temporal Evolution of Spatial Spillovers of Green Innovation">
+            <div class="rtrack" tabindex="0">
+              <div class="rslide"><img src="assets/research/aaag.jpg" alt="Development stages and city clusters used to trace spillovers of green innovation" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/aaag-2.jpg" alt="Moran's I and Geary's C by year" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/aaag-4.jpg" alt="Table 5: OLS and spatial econometric estimates with the spatial-temporal weight matrix" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/aaag-3.jpg" alt="Direct and indirect effects over time" loading="lazy" /></div>
             </div>
-            <p class="tl-body">
-              GPA: 3.53 / 4.0 &nbsp;·&nbsp;
-              <strong>Monbukagakusho Honors Scholarship (JASSO)</strong> recipient.
-              Coursework: Econometrics, Economic Theory, Information Analysis, Asian Economic Research.
-            </p>
-            <div class="tl-tags">
-              <span>Public Economics</span><span>JASSO Scholarship</span><span>Japan</span>
-            </div>
+            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
+            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
+            <div class="rdots"></div>
           </div>
-        </div>
-
-
+          <h4 class="rcard-title"><a href="https://doi.org/10.1080/24694452.2026.2683548" target="_blank" rel="noopener">Temporal Evolution of Spatial Spillovers of Green Innovation</a></h4>
+          <p class="rcard-src">Annals of the American Association of Geographers · 2026</p>
+          <p class="rcard-res"><span class="rcard-label">Result.</span> A dynamic spatial-temporal weight matrix for <strong>276 cities</strong> (2008–2021) shows strong positive spillovers, and a <strong>2017</strong> break from intercity competition to regional synergy.</p>
+        </article>
+        <article class="rcard">
+          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: How China's Low-Carbon City Pilot Program Promotes Green Investment">
+            <div class="rtrack" tabindex="0">
+              <div class="rslide"><img src="assets/research/lccp.jpg" alt="Maps of green investment and low-carbon pilot cities in China" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/lccp-2.jpg" alt="Event-study coefficients around pilot implementation" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/lccp-4.jpg" alt="Table 2: enterprise-level difference-in-differences results" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/lccp-3.jpg" alt="Moran's index of green investment by year" loading="lazy" /></div>
+            </div>
+            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
+            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
+            <div class="rdots"></div>
+          </div>
+          <h4 class="rcard-title"><a href="https://doi.org/10.1057/s41599-026-07607-z" target="_blank" rel="noopener">How China's Low-Carbon City Pilot Program Promotes Green Investment</a></h4>
+          <p class="rcard-src">Humanities and Social Sciences Communications · 2026</p>
+          <p class="rcard-res"><span class="rcard-label">Result.</span> The pilot program raises green investment by <strong>8.1–15.7%</strong> at the firm level and <strong>36–56%</strong> at the city level, with positive spillovers to neighbouring cities.</p>
+        </article>
+        <article class="rcard">
+          <div class="rcar" aria-roledescription="carousel" aria-label="Figures: Identifying Functional Agglomerations and Urban Centers with Open Data and Machine Learning">
+            <div class="rtrack" tabindex="0">
+              <div class="rslide"><img src="assets/research/centers-3.jpg" alt="Five-step framework from POI grids to urban sub-centers" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/centers-2.jpg" alt="Functional agglomerations identified in central Guangzhou" loading="lazy" /></div>
+              <div class="rslide"><img src="assets/research/centers.jpg" alt="Guangzhou Master Plan 2018–2035 beside the urban centers estimated from open data" loading="lazy" /></div>
+            </div>
+            <button class="rbtn rprev" type="button" aria-label="Previous figure">&#8249;</button>
+            <button class="rbtn rnext" type="button" aria-label="Next figure">&#8250;</button>
+            <div class="rdots"></div>
+          </div>
+          <h4 class="rcard-title"><a href="https://doi.org/10.1016/j.jum.2025.04.004" target="_blank" rel="noopener">Identifying Functional Agglomerations and Urban Centers with Open Data and Machine Learning</a></h4>
+          <p class="rcard-src">Journal of Urban Management · 2025</p>
+          <p class="rcard-res"><span class="rcard-label">Result.</span> K-means clustering of open POI data finds <strong>63 agglomerations</strong> and <strong>11 centers</strong> in Guangzhou, consistent with the city's 2018–2035 master plan.</p>
+        </article>
+      </div>
+      <h3 class="rgroup-title">Under Review</h3>
+      <div class="ugrid">
+        <article class="ucard">
+          <div class="ucover ucover-pnas" aria-hidden="true"><img src="assets/covers/pnas.jpg" alt="" width="300" height="400" loading="lazy" /><span>PNAS</span></div>
+          <div class="ucard-body">
+            <h4 class="ucard-title">Rain, River and the Downstream Cancer Mortality: Pesticide Usage in China</h4>
+            <p class="ucard-journal"><em>Proceedings of the National Academy of Sciences</em></p>
+            <p class="ucard-status">Under review</p>
+          </div>
+        </article>
+        <article class="ucard">
+          <div class="ucover ucover-lancet" aria-hidden="true"><img src="assets/covers/lancet.jpg" alt="" width="300" height="400" loading="lazy" /><span>The Lancet Planetary Health</span></div>
+          <div class="ucard-body">
+            <h4 class="ucard-title">Health Returns to Water Infrastructure: Evidence from a Policy Discontinuity in China</h4>
+            <p class="ucard-journal"><em>The Lancet Planetary Health</em></p>
+            <p class="ucard-status">Submitted</p>
+          </div>
+        </article>
+        <article class="ucard">
+          <div class="ucover ucover-cities" aria-hidden="true"><img src="assets/covers/cities.jpg" alt="" width="300" height="400" loading="lazy" /><span>Cities</span></div>
+          <div class="ucard-body">
+            <h4 class="ucard-title">Global Street-Level Indicators Link Street Types to Planning History in 688 Cities</h4>
+            <p class="ucard-journal"><em>Cities</em></p>
+            <p class="ucard-status">Submitted</p>
+          </div>
+        </article>
+        <article class="ucard">
+          <div class="ucover ucover-lup" aria-hidden="true"><img src="assets/covers/lup.jpg" alt="" width="300" height="400" loading="lazy" /><span>Land Use Policy</span></div>
+          <div class="ucard-body">
+            <h4 class="ucard-title">The 15-Minute Green Necklace: How Granular Parks Enhance Land Value</h4>
+            <p class="ucard-journal"><em>Land Use Policy</em></p>
+            <p class="ucard-status">Under review</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ========== RESEARCH / SELECTED PUBLICATIONS ========== -->
-  <section id="publications" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">Publications</h2>
-      <div class="pub-filter reveal">
-        <button class="pub-btn active" data-filter="all">All</button>
-        <button class="pub-btn" data-filter="published">Published &amp; Accepted</button>
-        <button class="pub-btn" data-filter="review">Under Review</button>
-        <button class="pub-btn" data-filter="working">Working Papers</button>
-      </div>
-
-      <div class="pub-list" id="pub-list">
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year status-badge accepted-badge">Accepted</span>
-          <div class="pub-body">
-            <h4>Non-linear Spatiotemporal Impacts of High-Speed Railway on Land Price</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, <strong>Zining Wang</strong> <em>(co-first)</em>, Jia Kang, Yuqing Guo</p>
-            <p class="pub-journal"><em>Transportation Research Part A: Policy and Practice</em> · Accepted 2026</p>
-            <div class="pub-tags"><span>HSR</span><span>Land Price</span><span>Non-linear Effects</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year status-badge accepted-badge">Accepted</span>
-          <div class="pub-body">
-            <h4>Is Green Product Trade a Pathway to Better Air Quality in China?</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Journal of Urban Management</em> · Accepted 2026</p>
-            <div class="pub-tags"><span>Green Trade</span><span>Air Quality</span><span>China Cities</span></div>
-          </div>
-        </div>
-
-        <!-- ---- PUBLISHED & ACCEPTED ---- -->
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>Discovering the Temporal Evolution of Spatial Spillovers of Green Innovation: An Innovative Approach Using Dynamic Spatial-Temporal Weight Matrices</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Annals of the American Association of Geographers</em> · 2026, 1–27 · <a href="https://doi.org/10.1080/24694452.2026.2683548" target="_blank" rel="noopener">DOI</a></p>
-            <div class="pub-tags"><span>Dynamic STW Matrices</span><span>Innovation Diffusion</span><span>Temporal Spillover</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>How does China's Low-Carbon City Pilot Program Promote Green Investment? A Spatial–Temporal Analysis at the City and Firm Levels</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a>, Bing He</p>
-            <p class="pub-journal"><em>Humanities and Social Sciences Communications</em> · 13, 1416 · <a href="https://doi.org/10.1057/s41599-026-07607-z" target="_blank" rel="noopener">DOI</a></p>
-            <div class="pub-tags"><span>Green Investment</span><span>Spatial-Temporal</span><span>Low-Carbon Policy</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>Public Transit Funding and Transit Use: A Panel Study of U.S. Urbanized Areas 2010–2019</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, <strong>Zining Wang</strong> <em>(co-first)</em>, Xuan Zhang, Kailai Wang</p>
-            <p class="pub-journal"><em>Transportation Research Part A: Policy and Practice</em> · 212, 105133 · <a href="https://doi.org/10.1016/j.tra.2026.105133" target="_blank" rel="noopener">DOI</a></p>
-            <div class="pub-tags"><span>Transit Policy</span><span>Ridership</span><span>U.S. Metro Areas</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>Is Taxi a Net Substitute or Complement for Public Transit? Evidence from High-Granularity Taxi GPS Data</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, <strong>Zining Wang</strong></p>
-            <p class="pub-journal"><em>Humanities and Social Sciences Communications</em> · Online first · <a href="https://doi.org/10.1057/s41599-026-08517-w" target="_blank" rel="noopener">DOI</a></p>
-            <div class="pub-tags"><span>Mode Choice</span><span>GPS Trajectory</span><span>Urban Mobility</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>State Entrepreneurialism under Economic Transition: Bounded Rationality in China's High-Speed Rail New Town Governance</h4>
-            <p class="pub-authors">Yu Tao, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a>, Dehao Shi, <strong>Zining Wang</strong></p>
-            <p class="pub-journal"><em>Urban Studies</em> · Online first, 00420980261464908</p>
-            <div class="pub-tags"><span>HSR New Towns</span><span>State Entrepreneurialism</span><span>Institutional Economics</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2026</span>
-          <div class="pub-body">
-            <h4>China's Model of Technology Leapfrog: A Case Study of Electric Vehicle Policies and the Development of Green Technology</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, <strong>Zining Wang</strong>, Renu Singh, Xinying Tan</p>
-            <p class="pub-journal"><em>Renewable and Sustainable Energy Reviews</em> · 226, Part D: 116414</p>
-            <div class="pub-tags"><span>EV Policy</span><span>Green Technology</span><span>China</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <h4>Trade of Eco-Friendly Products and CO₂ Emissions in China: A Spatial Spillover Analysis within the EKC Framework</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Journal of Cleaner Production</em> · 516, 145734</p>
-            <div class="pub-tags"><span>Eco Products</span><span>CO₂</span><span>EKC</span><span>Spatial Spillover</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <h4>Identifying Functional Agglomerations and Urban Centers Using Open-Source Data and Machine Learning: Framework, Applications and Planning Implications</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, Jianqi Li, <strong>Zining Wang</strong></p>
-            <p class="pub-journal"><em>Journal of Urban Management</em> · 14(4), 1099–1114 · <a href="https://doi.org/10.1016/j.jum.2025.04.004" target="_blank" rel="noopener">DOI</a></p>
-            <div class="pub-tags"><span>Machine Learning</span><span>Urban Centers</span><span>Open Data</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2025</span>
-          <div class="pub-body">
-            <h4>Does Environmental Regulation Affect Inward Foreign Direct Investment? Evidence from China</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, Bing He, Toshiyuki Fujita</p>
-            <p class="pub-journal"><em>Applied Economics Letters</em> · 32(19), 2877–2883</p>
-            <div class="pub-tags"><span>FDI</span><span>Environmental Regulation</span><span>China</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2023</span>
-          <div class="pub-body">
-            <h4>The Investment Development Path Theory: Evidence from China</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, Hao Wang, Bing He</p>
-            <p class="pub-journal"><em>Asian Journal of Economics and Business</em> · 4(2), 179–191</p>
-            <div class="pub-tags"><span>IDP Theory</span><span>China</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal" data-category="published">
-          <span class="pub-year">2022</span>
-          <div class="pub-body">
-            <h4>Does Trade Openness Influence the Development of Two-way Direct Investment? Evidence from Jiangsu Province, China</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, Bing He</p>
-            <p class="pub-journal"><em>Modern Economy Management</em> · 1(1), 6</p>
-            <div class="pub-tags"><span>Trade Openness</span><span>FDI</span><span>Jiangsu</span></div>
-          </div>
-        </div>
-
-        <!-- ---- UNDER REVIEW ---- -->
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Under Review</span>
-          <div class="pub-body">
-            <h4>Rain, River and the Downstream Cancer Mortality: An Innovative Spatiotemporal Analysis of Pesticide Usage in China</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Proceedings of the National Academy of Sciences (PNAS)</em> · Under Review</p>
-            <div class="pub-tags"><span>River-Network Spillover</span><span>Pesticides</span><span>Cancer Mortality</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Submitted</span>
-          <div class="pub-body">
-            <h4>Health Returns to Water Infrastructure: Evidence from a Policy Discontinuity in China</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a>, Xiaodong Chen</p>
-            <p class="pub-journal"><em>The Lancet Planetary Health</em> · Submitted</p>
-            <div class="pub-tags"><span>Water Infrastructure</span><span>Public Health</span><span>Regression Discontinuity</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Submitted</span>
-          <div class="pub-body">
-            <h4>Global Street-Level Indicators Link Street Types to Planning History in 688 Cities</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Cities</em> · Submitted</p>
-            <div class="pub-tags"><span>Street View Imagery</span><span>Urban Form</span><span>688 Cities</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Under Review</span>
-          <div class="pub-body">
-            <h4>The 15-Minute Green Necklace: How Granular Parks Enhance Land Value</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Land Use Policy</em> · Under Review</p>
-            <div class="pub-tags"><span>15-Minute City</span><span>Park Accessibility</span><span>Hedonic Pricing</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Under Review</span>
-          <div class="pub-body">
-            <h4>Green Amenities in a Hyper-Dense City: Nonlinear Thresholds, Price-Tier Heterogeneity, and Usage-Based Capitalization in Hong Kong</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, Teklebirhan Alemnew Gebeyehu, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Cities</em> · Under Review</p>
-            <div class="pub-tags"><span>Green Amenities</span><span>Price-Tier Heterogeneity</span><span>Hong Kong</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Under Review</span>
-          <div class="pub-body">
-            <h4>Green Space in the 15-Minute City: Market-Revealed Access Thresholds and Land Competition across 121 Chinese Cities</h4>
-            <p class="pub-authors"><strong>Wang Zining</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Environment and Planning B: Urban Analytics and City Science</em> · Under Review</p>
-            <div class="pub-tags"><span>Urban Greenspace</span><span>15-Minute City</span><span>Housing Capitalization</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal under-review" data-category="review">
-          <span class="pub-year status-badge">Submitted</span>
-          <div class="pub-body">
-            <h4>Do Local Land Use Regulations Combine to Reduce Commute Duration and Improve Job Accessibility in U.S. Metropolitan Areas?</h4>
-            <p class="pub-authors"><a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Zhu Pengyu</a>, <strong>Zining Wang</strong></p>
-            <p class="pub-journal"><em>Cities</em> · Submitted 12 April 2026</p>
-            <div class="pub-tags"><span>Land Use Regulation</span><span>Job Accessibility</span><span>Commute</span></div>
-          </div>
-        </div>
-
-        <!-- ---- WORKING PAPERS ---- -->
-        <div class="pub-card reveal working-paper" data-category="working">
-          <span class="pub-year status-badge working-badge">WP</span>
-          <div class="pub-body">
-            <h4>Generalized Spatio-Temporally Weighted Panel Data Model (GSTW-PDM)</h4>
-            <p class="pub-authors"><strong>Zining Wang</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Working Paper</em> · Cross-period spillovers, endogenous weights &amp; control-function estimators</p>
-            <div class="pub-tags"><span>Spatial Econometrics</span><span>Cross-Period Spillover</span><span>Control Function</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal working-paper" data-category="working">
-          <span class="pub-year status-badge working-badge">WP</span>
-          <div class="pub-body">
-            <h4>Building Without Residents: A Political Economy of Ghost Cities in China</h4>
-            <p class="pub-authors"><strong>Zining Wang</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Working Paper</em> · GDP-tournament game model; 35-year nighttime-light &amp; satellite panel</p>
-            <div class="pub-tags"><span>Ghost Cities</span><span>Political Economy</span><span>Nighttime Lights</span></div>
-          </div>
-        </div>
-
-        <div class="pub-card reveal working-paper" data-category="working">
-          <span class="pub-year status-badge working-badge">WP</span>
-          <div class="pub-body">
-            <h4>Seeing Slums: Multi-Source Detection of Informal Settlements Across the Global South</h4>
-            <p class="pub-authors"><strong>Zining Wang</strong>, <a class="coauthor" href="https://pengyuzhu.com/" target="_blank" rel="noopener">Pengyu Zhu</a></p>
-            <p class="pub-journal"><em>Working Paper</em> · Vision-language models for zero-shot cross-regional detection</p>
-            <div class="pub-tags"><span>Informal Settlements</span><span>Vision-Language Models</span><span>Global South</span></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== CONFERENCES ========== -->
-  <section id="research" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title reveal">Conference Presentations</h2>
-      <div class="conf-grid">
-        <div class="conf-card reveal">
-          <span class="conf-year">2026</span>
-          <div>
-            <h4>"Spatial Panel Regression (SPR): Discovering the Temporal Evolution of Spatial Spillovers"</h4>
-            <p>International Conference · Lesvos Island, Greece</p>
-          </div>
-        </div>
-        <div class="conf-card reveal">
-          <span class="conf-year">2025</span>
-          <div>
-            <h4>"Is Green Product Trade a Pathway to Better Air Quality in China?"</h4>
-            <p>Oxford University · Oxford, United Kingdom</p>
-          </div>
-        </div>
-        <div class="conf-card reveal">
-          <span class="conf-year">2025</span>
-          <div>
-            <h4>"New Spatial-Temporal Weight Matrices"</h4>
-            <p>20th Anniversary Conference of the Japan Association for Applied Economics · Hyogo Prefectural University, Kobe, Japan</p>
-          </div>
-        </div>
-        <div class="conf-card reveal">
-          <span class="conf-year">2024</span>
-          <div>
-            <h4>"The Impact of Environmental Regulation on Green Investment in China"</h4>
-            <p>Japan Association for Applied Economics · Nishinomiya, Hyogo, Japan</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SKILLS ========== -->
-  <section id="skills" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>Econometrics &amp; Statistics</h3>
-          <div class="skill-tags">
-            <span class="skill-tag tier-1">Stata</span>
-            <span class="skill-tag tier-1">R</span>
-            <span class="skill-tag tier-1">GeoDa</span>
-            <span class="skill-tag tier-2">MATLAB</span>
-            <span class="skill-tag tier-2">Spatial Econometrics</span>
-            <span class="skill-tag tier-2">Panel Data</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Programming &amp; ML</h3>
-          <div class="skill-tags">
-            <span class="skill-tag tier-1">Python</span>
-            <span class="skill-tag tier-1">PyTorch</span>
-            <span class="skill-tag tier-2">UNet</span>
-            <span class="skill-tag tier-2">ResNet</span>
-            <span class="skill-tag tier-2">YOLO</span>
-            <span class="skill-tag tier-2">Transformer</span>
-            <span class="skill-tag tier-2">LLM Fine-tuning</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>GIS &amp; Visualization</h3>
-          <div class="skill-tags">
-            <span class="skill-tag tier-1">ArcGIS</span>
-            <span class="skill-tag tier-2">3D Visualization</span>
-            <span class="skill-tag tier-2">Spatial Analysis</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Academic Writing</h3>
-          <div class="skill-tags">
-            <span class="skill-tag tier-1">LaTeX</span>
-            <span class="skill-tag tier-2">Scientific Writing</span>
-            <span class="skill-tag tier-2">Peer Review</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Languages</h3>
-          <div class="skill-tags">
-            <span class="skill-tag tier-1">Chinese (Native)</span>
-            <span class="skill-tag tier-1">English (TOEFL 105)</span>
-            <span class="skill-tag tier-2">Japanese (JLPT)</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== CONTACT ========== -->
   <section id="contact" class="section">
     <div class="container">
       <h2 class="section-title reveal">Contact</h2>
@@ -829,7 +395,6 @@
       </dl>
     </div>
   </section>
-
   </main>
   </div>
 
@@ -851,6 +416,6 @@
   </footer>
 
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-label="Enlarged figure"><img alt="" /></div>
-<script src="script.js?v=20261130t"></script>
+<script src="script.js?v=20261130w"></script>
 </body>
 </html>

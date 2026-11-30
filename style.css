@@ -18,7 +18,7 @@
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.6rem; }
 body {
   background: var(--bg); color: var(--text);
   font-family: var(--font-head); font-size: 1.0625rem; line-height: 1.62;
@@ -35,19 +35,37 @@ strong { font-weight: 600; color: var(--ink); }
 /* ============================================================
    NAV
    ============================================================ */
-#navbar { background: var(--bg); border-bottom: 1px solid var(--line); font-family: var(--font-body); }
+#navbar {
+  position: sticky; top: 0; z-index: 100; font-family: var(--font-body);
+  background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line);
+  -webkit-backdrop-filter: saturate(1.4) blur(8px); backdrop-filter: saturate(1.4) blur(8px);
+  transition: box-shadow .25s ease;
+}
+#navbar.scrolled { box-shadow: 0 1px 10px rgba(20,30,60,.07); }
 .nav-inner {
-  max-width: 900px; margin: 0 auto; padding: .8rem 2rem;
-  display: flex; justify-content: center; align-items: center; gap: 1.5rem;
+  max-width: 900px; margin: 0 auto; padding: 0 2rem; min-height: 3.6rem;
+  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
 }
-.nav-logo {
-  font-family: var(--font-head); font-size: 1.1rem; font-weight: 600;
-  color: var(--ink); white-space: nowrap;
+.nav-brand {
+  font-family: var(--font-head); font-size: 1.12rem; font-weight: 600; color: var(--ink); white-space: nowrap;
+  transition: opacity .25s ease;
 }
-.nav-logo:hover { color: var(--ink); text-decoration: none; }
-.nav-links { display: flex; gap: 1.6rem; list-style: none; }
-.nav-links a { font-size: .95rem; color: var(--muted); }
-.nav-links a:hover, .nav-links a.active-nav { color: var(--link); text-decoration: none; }
+.nav-brand span { font-family: 'LXGW WenKai TC', 'Kaiti SC', serif; font-weight: 400; font-size: .9em; margin-left: .3rem; color: var(--muted); }
+.nav-brand:hover { color: var(--ink); text-decoration: none; }
+/* on the home page the name is already in the banner, so it appears only after scrolling past it */
+body.home .nav-brand { opacity: 0; pointer-events: none; }
+body.home.past-banner .nav-brand { opacity: 1; pointer-events: auto; }
+.nav-links { display: flex; gap: 1.9rem; list-style: none; margin-left: auto; }
+.nav-links a {
+  position: relative; display: block; padding: 1.15rem 0; font-size: 1rem; font-weight: 600; color: #4a4a4a;
+}
+.nav-links a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--link);
+  transform: scaleX(0); transition: transform .2s ease;
+}
+.nav-links a:hover { color: var(--link); text-decoration: none; }
+.nav-links a:hover::after, .nav-links a.active-nav::after { transform: scaleX(1); }
+.nav-links a.active-nav { color: var(--link); }
 
 .hamburger {
   display: none; flex-direction: column; gap: 5px; padding: .4rem;
@@ -111,6 +129,33 @@ strong { font-weight: 600; color: var(--ink); }
 }
 main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 
+/* ---- Home: About beside a narrow news column ---- */
+.home-split { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 3rem; align-items: start; }
+.home-news .section-title { font-size: 1.2rem; }
+.home-news .news-item { grid-template-columns: 1fr; gap: .1rem; padding: .55rem 0; }
+.home-news .news-date { font-size: .82rem; padding-top: 0; }
+.home-news .news-body { font-size: .93rem; line-height: 1.5; }
+.home-news .news-tag { font-size: .7rem; }
+.home-news .news-more summary { margin-left: 0; font-size: .9rem; }
+@media (min-width: 901px) { .home-split .interest-list li > div { grid-template-columns: 170px 1fr; gap: 1rem; } }
+@media (max-width: 900px) { .home-split { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---- Sub-page banner: a slim strip with the page title ---- */
+.banner.banner-slim { height: clamp(170px, 17vw, 230px); }
+.banner-slim img { object-position: 50% 62%; }
+.banner-kicker { font-size: clamp(.95rem, 1.5vw, 1.05rem); color: rgba(255,255,255,.92); margin-bottom: .35rem; }
+.banner-kicker .banner-name-cn { font-size: 1em; }
+
+.page-jump { margin: -.4rem 0 1rem; font-family: var(--font-body); font-size: .92rem; color: var(--muted); }
+
+/* ---- CV page ---- */
+.cv-lead { max-width: 40rem; margin-bottom: .9rem; }
+.cv-button {
+  display: inline-block; padding: .5rem 1.1rem; border: 1px solid var(--link); border-radius: 3px;
+  font-family: var(--font-body); font-weight: 600; color: var(--link);
+}
+.cv-button:hover { background: var(--link); color: #fff; text-decoration: none; }
+
 /* ---- About ---- */
 .about-grid { display: block; }
 .about-text p { margin-bottom: .9rem; }
@@ -171,6 +216,28 @@ main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 .rcard-res { margin: .45rem 0 0; font-size: .95rem; line-height: 1.5; }
 .rcard-res strong { color: var(--ink); font-weight: 600; }
 .rcard-label { font-style: italic; color: var(--muted); }
+
+/* ---- Under review: journal cover + title ---- */
+.ugrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 2rem; }
+.ucard { display: grid; grid-template-columns: 92px 1fr; gap: 1.1rem; align-items: start; }
+.ucover {
+  position: relative; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid var(--line);
+  display: flex; align-items: flex-end; padding: .55rem; background: #f4f4f2;
+}
+.ucover img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
+.ucover span { position: relative; font-family: var(--font-head); font-size: .72rem; overflow-wrap: anywhere; font-weight: 600; line-height: 1.2; color: #fff; }
+.ucover::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 38%; }
+.ucover-pnas { background: #fff; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: .35rem; padding: .5rem; }
+.ucover-pnas::before { height: 6px; background: #1d3f7a; }
+.ucover-pnas span { color: #1d3f7a; font-family: 'Source Sans 3', sans-serif; font-size: 1.35rem; font-weight: 600; letter-spacing: .04em; }
+.ucover-pnas small { font-family: var(--font-body); font-size: .5rem; line-height: 1.25; color: #4a5a78; }
+.ucover-lancet { background: #234f3b; }  .ucover-lancet::before { background: #2f6a4f; }
+.ucover-cities { background: #6b4a2b; }  .ucover-cities::before { background: #8a6038; }
+.ucover-lup    { background: #3e5a2a; }  .ucover-lup::before    { background: #557a3a; }
+.ucard-title { font-family: var(--font-head); font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--ink); }
+.ucard-journal { margin-top: .3rem; font-size: .95rem; color: var(--text); }
+.ucard-status { margin-top: .1rem; font-family: var(--font-body); font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 600px) { .ugrid { grid-template-columns: 1fr; } .ucard { grid-template-columns: 76px 1fr; } }
 
 /* ---- News ---- */
 .news-item { display: grid; grid-template-columns: 84px 1fr; gap: 1.2rem; padding: .5rem 0; border-top: 1px solid var(--line); }
@@ -264,12 +331,14 @@ a.news-title:hover { color: var(--link); text-decoration-color: var(--link); }
    RESPONSIVE
    ============================================================ */
 @media (max-width: 900px) {
-  .nav-links { flex-wrap: wrap; justify-content: center; gap: .2rem 1.1rem; }
+  .nav-inner { padding: 0 1rem; min-height: 3rem; justify-content: center; }
+  .nav-brand { display: none; }
+  .nav-links { margin-left: 0; gap: 1.15rem; }
+  .nav-links a { padding: .85rem 0; font-size: .95rem; }
   .hamburger { display: none; }
 }
 
 @media (max-width: 600px) {
-  .nav-inner { padding: .8rem 1.25rem; }
   .layout { padding: 1.5rem 1.25rem 3rem; }
   .hero-inner { gap: 1.2rem; align-items: flex-start; }
   .banner img { object-position: 64% 100%; }

@@ -10,6 +10,13 @@ const onScroll = () => {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   if (progress) progress.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
 };
+const banner = document.querySelector('.banner');
+const onScrollBrand = () => {
+  if (!document.body.classList.contains('home') || !banner) return;
+  document.body.classList.toggle('past-banner', window.scrollY > banner.offsetTop + banner.offsetHeight - 70);
+};
+window.addEventListener('scroll', onScrollBrand, { passive: true });
+onScrollBrand();
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
@@ -51,7 +58,7 @@ pubBtns.forEach(btn => {
 
 // ---- Active nav link on scroll ----
 const sections = document.querySelectorAll('section[id]');
-const navLinkEls = document.querySelectorAll('.nav-links a');
+const navLinkEls = [...document.querySelectorAll('.nav-links a')].filter(a => a.getAttribute('href').startsWith('#'));
 window.addEventListener('scroll', () => {
   let current = '';
   sections.forEach(sec => {

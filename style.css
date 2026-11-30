@@ -58,18 +58,19 @@ strong { font-weight: 600; color: var(--ink); }
 /* ============================================================
    BANNER: full-width photograph, name centred in the sky
    ============================================================ */
-.banner { position: relative; height: clamp(280px, 38vw, 500px); overflow: hidden; background: #56649a; }
+.banner { position: relative; height: clamp(270px, 32vw, 450px); overflow: hidden; background: #56649a; }
+.banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(40,46,92,.22), rgba(40,46,92,0) 45%); }
 .banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 100%; }
 .banner-text {
-  position: relative; max-width: 900px; margin: 0 auto; padding: clamp(2.2rem, 6.5vw, 5rem) 1.5rem 0;
+  position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: clamp(1.4rem, 2.8vw, 2.6rem) 1.5rem 0;
   text-align: center; color: #fff;
 }
 .banner-name {
-  font-family: var(--font-head); font-weight: 600; font-size: clamp(2.1rem, 4.6vw, 3.1rem); line-height: 1.1;
+  font-family: var(--font-head); font-weight: 600; font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.15;
   color: #fff; text-shadow: 0 1px 3px rgba(40,46,90,.25);
 }
-.banner-name-cn { display: block; margin-top: .45rem; font-family: var(--font-body); font-weight: 400; font-size: .46em; letter-spacing: .25em; }
-.banner-role { margin-top: .8rem; font-size: clamp(.95rem, 1.6vw, 1.1rem); line-height: 1.55; color: rgba(255,255,255,.95); }
+.banner-name-cn { margin-left: .45rem; font-family: 'LXGW WenKai TC', 'Kaiti SC', 'STKaiti', serif; font-weight: 400; font-size: .7em; letter-spacing: .12em; }
+.banner-role { margin-top: .45rem; font-size: clamp(.92rem, 1.5vw, 1.05rem); line-height: 1.55; color: rgba(255,255,255,.95); }
 
 /* ============================================================
    LAYOUT: one column
@@ -80,8 +81,8 @@ strong { font-weight: 600; color: var(--ink); }
 /* ---- Header: name and links left, photo right ---- */
 #hero { margin-bottom: 2.6rem; }
 .hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; }
-.hero-photo-wrap { flex: 0 0 150px; width: 150px; }
-.hero-photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 0%; border-radius: 2px; }
+.hero-photo-wrap { flex: 0 0 180px; width: 180px; }
+.hero-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 2px; }
 .hero-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 .hero-name {
   order: 1; font-family: var(--font-head); font-weight: 600; font-size: 2.3rem;
@@ -172,15 +173,26 @@ main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 .rcard-label { font-style: italic; color: var(--muted); }
 
 /* ---- News ---- */
-.news-item { display: grid; grid-template-columns: 90px 1fr; gap: 1.2rem; padding: .55rem 0; }
-.news-date { font-size: .95rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.news-tag { font-size: .95rem; font-weight: 600; color: var(--link); }
-.news-tag.submitted, .news-tag.working { color: var(--muted); }
-.news-tag::after { content: ": "; }
-.news-body { font-size: 1rem; }
+.news-item { display: grid; grid-template-columns: 84px 1fr; gap: 1.2rem; padding: .5rem 0; border-top: 1px solid var(--line); }
+.news-list > .news-item:first-of-type { border-top: none; }
+.news-date { font-size: .92rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: .1rem; }
+.news-body { font-size: 1rem; line-height: 1.55; }
 .news-body p { display: inline; }
-.news-body strong { font-weight: 400; color: var(--text); }
-.news-body a { word-break: break-word; }
+.news-tag { font-family: var(--font-body); font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--link); margin-right: .45rem; }
+.news-tag.submitted, .news-tag.working { color: var(--muted); }
+.news-title { color: var(--ink); }
+.news-body strong { font-weight: 400; color: var(--ink); }
+a.news-title { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a.news-title:hover { color: var(--link); text-decoration-color: var(--link); }
+.news-more { margin-top: .2rem; }
+.news-more summary {
+  display: inline-block; margin: .6rem 0 .2rem calc(84px + 1.2rem); cursor: pointer; list-style: none;
+  font-family: var(--font-body); font-size: .95rem; color: var(--link);
+}
+.news-more summary::-webkit-details-marker { display: none; }
+.news-more summary::after { content: " ↓"; }
+.news-more[open] summary::after { content: " ↑"; }
+.news-more[open] summary { margin-bottom: .4rem; }
 
 /* ---- Education ---- */
 .tl-item { padding: .2rem 0 1.2rem; }
@@ -250,12 +262,13 @@ footer p { font-size: .88rem; color: var(--muted); }
   .layout { padding: 1.5rem 1.25rem 3rem; }
   .hero-inner { gap: 1.2rem; align-items: flex-start; }
   .banner img { object-position: 64% 100%; }
-  .hero-photo-wrap { flex-basis: 104px; width: 104px; }
+  .hero-photo-wrap { flex-basis: 112px; width: 112px; }
   .rgrid { grid-template-columns: 1fr; }
   .hero-name { font-size: 1.6rem; }
   .hero-eyebrow, .hero-affil, .hero-link { font-size: 1rem; }
   .interest-list li > div, .skill-group { grid-template-columns: 1fr; gap: .1rem; }
   .news-item, .pub-card, .conf-card { grid-template-columns: 1fr; gap: .1rem; }
+  .news-more summary { margin-left: 0; }
   .tl-header { flex-direction: column; gap: .1rem; }
   footer { padding: 1.2rem 1.25rem 1.6rem; }
 }
@@ -266,5 +279,4 @@ footer p { font-size: .88rem; color: var(--muted); }
 .hero-name-cn, .hero-links, .news-date, .tl-date, .pub-year, .conf-year, .pub-filter, .rcard-src,
 .contact-card strong, footer, .rdots { font-family: var(--font-body); }
 main h3, .pub-body h4, .interest-list strong, .skill-group h3 { font-family: var(--font-head); }
-.u-short { display: none; }
-@media (max-width: 600px) { .u-long { display: none; } .u-short { display: inline; } .hero-hi { font-size: 1.15rem; } }
+@media (max-width: 600px) { .hero-hi { font-size: 1.15rem; } }

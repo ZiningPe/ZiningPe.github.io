@@ -12,6 +12,7 @@
   --link:   #1d4f91;   /* single accent */
   --link-d: #123463;
   --tint:   #e9eff7;   /* pale blue */
+  --side-col: 230px;   /* photo and news column width */
 
   --font-body: 'Source Sans 3', -apple-system, 'Helvetica Neue', Arial, 'PingFang SC', sans-serif;
   --font-head: 'Source Serif 4', Georgia, 'Songti SC', serif;
@@ -98,8 +99,9 @@ body.home.past-banner .nav-brand { opacity: 1; pointer-events: auto; }
 
 /* ---- Header: name and links left, photo right ---- */
 #hero { margin-bottom: 2.6rem; }
-.hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; }
-.hero-photo-wrap { flex: 0 0 180px; width: 180px; }
+/* the intro uses the same two columns as About + News below, so the photo lines up with the news column */
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) var(--side-col); gap: 3rem; align-items: start; }
+.hero-photo-wrap { width: 100%; }
 .hero-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 2px; }
 .hero-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 .hero-name {
@@ -130,12 +132,12 @@ body.home.past-banner .nav-brand { opacity: 1; pointer-events: auto; }
 main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 
 /* ---- Home: About beside a narrow news column ---- */
-.home-split { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 3rem; align-items: start; }
+.home-split { display: grid; grid-template-columns: minmax(0, 1fr) var(--side-col); gap: 3rem; align-items: start; }
 .home-news .section-title { font-size: 1.2rem; }
 .home-news .news-item { grid-template-columns: 1fr; gap: .1rem; padding: .55rem 0; }
 .home-news .news-date { font-size: .82rem; padding-top: 0; }
 .home-news .news-body { font-size: .93rem; line-height: 1.5; }
-.home-news .news-tag { font-size: .7rem; }
+.home-news .news-tag { display: none; }  /* the sentence already says accepted / published */
 .home-news .news-more summary { margin-left: 0; font-size: .9rem; }
 @media (min-width: 901px) { .home-split .interest-list li > div { grid-template-columns: 170px 1fr; gap: 1rem; } }
 @media (max-width: 900px) { .home-split { grid-template-columns: 1fr; gap: 0; } }
@@ -158,6 +160,9 @@ main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 .about-grid { display: block; }
 .about-text p { margin-bottom: .9rem; }
 .about-text em { font-style: italic; }
+.about-text a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.about-text a:hover { color: var(--link); text-decoration-color: var(--link); }
+.about-text a strong { color: inherit; }
 .stat-row { display: none; }           /* counters are not shown in this layout */
 .about-interests { margin-top: 1.8rem; }
 .about-interests h3 { margin-bottom: .5rem; }
@@ -341,9 +346,9 @@ a.news-title:hover { color: var(--link); text-decoration-color: var(--link); }
 
 @media (max-width: 600px) {
   .layout { padding: 1.5rem 1.25rem 3rem; }
-  .hero-inner { gap: 1.2rem; align-items: flex-start; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr) 112px; gap: 1.2rem; }
   .banner img { object-position: 64% 100%; }
-  .hero-photo-wrap { flex-basis: 112px; width: 112px; }
+
   .rgrid { grid-template-columns: 1fr; }
   .hero-name { font-size: 1.6rem; }
   .hero-eyebrow, .hero-affil, .hero-link { font-size: 1rem; }

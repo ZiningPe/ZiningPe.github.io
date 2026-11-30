@@ -146,8 +146,6 @@ main h3 { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
 .banner-kicker { font-size: clamp(.95rem, 1.5vw, 1.05rem); color: rgba(255,255,255,.92); margin-bottom: .35rem; }
 .banner-kicker .banner-name-cn { font-size: 1em; }
 
-.page-jump { margin: -.4rem 0 1rem; font-family: var(--font-body); font-size: .92rem; color: var(--muted); }
-
 /* ---- CV page ---- */
 .cv-lead { max-width: 40rem; margin-bottom: .9rem; }
 .cv-button {
@@ -289,6 +287,9 @@ a.news-title:hover { color: var(--link); text-decoration-color: var(--link); }
 .pub-authors strong { font-weight: 600; }
 .pub-journal { font-size: 1rem; color: var(--text); }
 .pub-tags { display: none; }
+.pub-rank { margin-top: .2rem; font-family: var(--font-body); font-size: .85rem; color: var(--muted); }
+.pub-q { display: inline-block; margin-right: .35rem; padding: 0 .35rem; border: 1px solid var(--link); border-radius: 2px; font-size: .72rem; font-weight: 600; line-height: 1.5; color: var(--link); }
+.pub-note { margin: -.2rem 0 .6rem; font-family: var(--font-body); font-size: .85rem; color: var(--muted); }
 
 /* ---- Conferences ---- */
 .conf-card { display: grid; grid-template-columns: 90px 1fr; gap: 1.2rem; padding: .6rem 0; border-top: 1px solid var(--line); }
